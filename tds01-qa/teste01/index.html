@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de QA - teste o1</title>
+
+    <style>
+        body{
+            font-family: sans-serif;
+        }
+        h1{
+            border-bottom: 2px solid #333;
+        }
+        #resultados{
+            list-style: none;
+            padding-left: 0;
+        }
+        #resultados li{
+            padding: 8px ;
+            margin-bottom: 5px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .passou{
+            color: #0d6836;
+            background: #d1f3e0;
+            border: 1px solid #75d09c;
+        }
+        .falhou{
+            color: #a30e1f;
+            background: #f8d7da;
+            border: 1 px solid #f5c6cb;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> Resultados dos teste (QA de caixa branca)</h1>
+    <ul id="resultados">
+
+    </ul>
+    <!-- Uso type tipo de arquivo gravado
+     module -- é o que  liga a capacidade do navegador
+     -->
+
+    <script type="module" src="./runner.js"></script>
+    
+    
+</body>
+</html>
